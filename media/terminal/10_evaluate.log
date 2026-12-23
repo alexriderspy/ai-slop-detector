@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro ai-slop-detector % python evaluate.py
+$ python evaluate.py
 W1024 13:01:09.510000 32095 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
 
 == HN test (home): 81 human, 81 AI ==

@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro ai-slop-detector % gh run view 40074590061 -R alexriderspy/ai-slop-detector --verbose
+$ gh run view 40074590061 -R alexriderspy/ai-slop-detector --verbose
 
 ✓ main ci · 40074590061
 Triggered via push about 2 minutes ago

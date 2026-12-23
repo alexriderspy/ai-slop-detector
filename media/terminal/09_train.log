@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro ai-slop-detector % python train.py
+$ python train.py
 W1024 12:55:11.142000 31303 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
 train 640 texts, test 162 texts
 

@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro ai-slop-detector % python scripts/peek_pair.py 9551937
+$ python scripts/peek_pair.py 9551937
 story: Announcing Rust 1.0 (2015)
 
 --- HUMAN, 86 words ---

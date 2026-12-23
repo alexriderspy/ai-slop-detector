@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro ai-slop-detector % python data/generate_ai.py
+$ python data/generate_ai.py
 50/401  28 words  All Our Patent Are Belong To You
 100/401  40 words  Google engineer writing Amazon reviews on USB-C cables that 
 150/401  82 words  Dear GitHub

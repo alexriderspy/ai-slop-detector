@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro ai-slop-detector % pytest -v --no-header
+$ pytest -v --no-header
 ============================================ test session starts =============================================
 collecting ... collected 20 items
 

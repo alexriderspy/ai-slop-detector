@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro ai-slop-detector % uvicorn slop.api:app --host 127.0.0.1 --port 55919
+$ uvicorn slop.api:app --host 127.0.0.1 --port 55919
 INFO:     Started server process [32350]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.

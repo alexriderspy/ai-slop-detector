@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro ai-slop-detector % python scripts/rule_rates.py
+$ python scripts/rule_rates.py
 per 1,000 words     HN human       HN AI  Wiki human
 stock_word              0.18        5.85        0.17
 not_x_but_y             0.13        0.39        0.00

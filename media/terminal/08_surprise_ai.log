@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro ai-slop-detector % python scripts/demo_surprise.py The focus on safety without sacrificing performance is a game-changer.
+$ python scripts/demo_surprise.py The focus on safety without sacrificing performance is a game-changer.
 W1024 12:54:46.816000 31268 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
            'The'  surprise  5.94
         ' focus'  surprise  9.01

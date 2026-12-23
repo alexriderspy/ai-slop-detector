@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro ai-slop-detector % python scripts/demo_surprise.py I can't help but feel the language has a very steep learning curve, however.
+$ python scripts/demo_surprise.py I can't help but feel the language has a very steep learning curve, however.
 W1024 12:54:59.476000 31279 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
              'I'  surprise  7.17
           ' can'  surprise  3.60
